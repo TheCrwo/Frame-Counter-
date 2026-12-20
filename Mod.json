@@ -1,0 +1,23 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "thecrwo.frame-counter",
+	"name": "Frame Counter",
+	"version": "v1.0.0",
+	"developer": "TheCrwo",
+	"description": "Shows the current frame while playing a level.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Show counter",
+			"default": true
+		},
+		"scale": {
+			"type": "float",
+			"name": "Scale",
+			"default": 0.4,
